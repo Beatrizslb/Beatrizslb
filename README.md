@@ -1,30 +1,21 @@
 ## Olá! Eu sou Ana Beatriz 💻
 
 <div align="center">
-
-<picture>
   <img
-    height="180"
+    width="49%"
     src="https://github-readme-stats-fast.vercel.app/api?username=Beatrizslb&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9&include_all_commits=true&show_icons=true&rank_icon=github&hide_title=true"
-    alt="Beatrizslb's GitHub Stats"
+    alt="GitHub Stats"
   />
-</picture>
-
-<picture>
   <img
-    height="180"
+    width="49%"
     src="https://streak-stats.demolab.com/?user=Beatrizslb&theme=dracula&background=00000000&border=BD93F9&border_radius=12"
-    alt="Beatrizslb's GitHub Streak"
+    alt="GitHub Streak"
   />
-</picture>
-
-<picture>
   <img
+    width="99%"
     src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Beatrizslb&layout=compact&langs_count=16&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9&card_width=800"
-    alt="Beatrizslb's Top Languages"
+    alt="Top Languages"
   />
-</picture>
-
 </div>
 
 <p align="center">
