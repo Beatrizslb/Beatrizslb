@@ -4,7 +4,7 @@
 
 <picture>
   <img
-    height="180em"
+    height="180"
     src="https://github-readme-stats-fast.vercel.app/api?username=Beatrizslb&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9&include_all_commits=true&show_icons=true&rank_icon=github&hide_title=true"
     alt="Beatrizslb's GitHub Stats"
   />
@@ -12,33 +12,33 @@
 
 <picture>
   <img
-    height="180em"
-    src="https://github-readme-stats-fast.vercel.app/api/streak/?username=Beatrizslb&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9"
+    height="180"
+    src="https://streak-stats.demolab.com/?user=Beatrizslb&theme=dracula&background=00000000&border=BD93F9&border_radius=12"
     alt="Beatrizslb's GitHub Streak"
   />
 </picture>
 
 <picture>
   <img
-    height="180em"
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Beatrizslb&layout=compact&langs_count=16&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9"
-      alt="Beatrizslb's Top Languages"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Beatrizslb&layout=compact&langs_count=16&theme=dracula&bg_color=00000000&border_radius=12&border_color=bd93f9&card_width=800"
+    alt="Beatrizslb's Top Languages"
   />
 </picture>
+
 </div>
 
-<table align="center">
-  <tr>
-    <td><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></td>
-    <td><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></td>
-    <td><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></td>
-    <td><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></td>
-    <td><img height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/></td>
-    <td><img height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"/></td>
-    <td><img height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"/></td>
-    <td><img height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"/></td>
-  </tr>
-</table>
+<p align="center">
+  <img width="40" src="https://skillicons.dev/icons?i=js" />
+  <img width="40" src="https://skillicons.dev/icons?i=html" />
+  <img width="40" src="https://skillicons.dev/icons?i=css" />
+  <img width="40" src="https://skillicons.dev/icons?i=python" />
+  <img width="40" src="https://skillicons.dev/icons?i=git" />
+  <img width="40" src="https://skillicons.dev/icons?i=github" />
+  <img width="40" src="https://skillicons.dev/icons?i=mysql" />
+  <img width="40" src="https://skillicons.dev/icons?i=java" />
+  <img width="40" src="https://skillicons.dev/icons?i=php" />
+  <img width="40" src="https://skillicons.dev/icons?i=c" />
+</p>
 
 ##
 
